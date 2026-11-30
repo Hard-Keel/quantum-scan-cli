@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.8.0 (not yet released)
 
 - **`quantum-scan image` pulls straight from a registry.** Give it an image name, like `nginx:1.27-alpine` or `ghcr.io/acme/api@sha256:…`, and it reads the image over the registry API with no Docker or Podman daemon. It only reads. It uses the login already on the machine: Podman's auth file, then Docker's `config.json` and its credential helpers. Credentials go only to an https registry, or to one on this machine. `--platform` picks one platform of a multi-platform image. Every manifest and layer is checked against its digest.
 - **Encryption built into programs.** Programs and shared libraries the application brought along (in `/usr/local`, `/opt` and its own folders) are read for statically linked OpenSSL, LibreSSL, BoringSSL, AWS-LC, Mbed TLS, wolfSSL, Libgcrypt, libsodium, liboqs and Rust's ring, with versions where the build records one. A program that links to the system's OpenSSL isn't counted as a copy of its own, even though it carries the version text.
