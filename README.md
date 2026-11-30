@@ -4,7 +4,7 @@ A free post-quantum readiness scanner. It finds encryption that quantum computer
 
 It grades readiness from A+ to F and writes an encryption inventory (a CycloneDX cryptography bill of materials, or CBOM), SARIF for code scanning, and a plan for moving to post-quantum (PQC) methods on NIST's timeline. Use it from the command line or as a GitHub Action.
 
-Free and open source under the Apache 2.0 license. No account and no dependencies. Your code and results stay on your machine; see [Anonymized sharing](#anonymized-sharing) for the one small summary it sends, and how to turn it off.
+Free to use and source available under the [Functional Source License](#license). No account and no dependencies. Your code and results stay on your machine; see [Anonymized sharing](#anonymized-sharing) for the one small summary it sends, and how to turn it off.
 
 ## Run it
 
@@ -379,3 +379,11 @@ Detection rules for new languages and libraries are plain JSON files in [`rules/
 [Install Hard Keel Quantum Scan on GitHub](https://github.com/apps/hard-keel-quantum-scan) to run the same checks on every pull request with nothing to set up. It comments on the pull request, posts a check result, and keeps a report link for each repository that stays current.
 
 Built by [Hard Keel](https://hardkeel.com). Questions: contact@hardkeel.com. Security reports: security@hardkeel.com.
+
+## License
+
+Source available under the Functional Source License, Version 1.1, ALv2 Future License ([FSL-1.1-ALv2](LICENSE)). You can read, build and audit every line, and use the scanner on your own code and systems, at work too. The one thing it rules out is offering it, or something built from it, as a competing product or service. Each version becomes Apache 2.0 two years after its release.
+
+Versions 0.7.0 and earlier were released under the Apache License 2.0 and stay under it.
+
+Copyright 2026 Hard Keel ([hardkeel.com](https://hardkeel.com)).

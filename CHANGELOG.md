@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **New license: the Functional Source License (FSL-1.1-ALv2).** The source stays public and free to use on your own code and systems, commercially included. Offering the scanner, or something built from it, as a competing product or service isn't allowed. Each version becomes Apache 2.0 two years after its release. 0.7.0 and earlier stay under Apache 2.0.
+
 ## 0.7.0
 
 - **Nothing is sent from CI pipelines unless you turn it on.** When `CI` or `GITHUB_ACTIONS` is set, the scan makes no outbound call. Set `QUANTUM_SCAN_SHARING=on` to share from a pipeline. Runs on a workstation are unchanged.
