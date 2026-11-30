@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: FSL-1.1-ALv2
+// Copyright 2026 Hard Keel (https://hardkeel.com)
 // Quick check of hosts the person names. For TLS: the two handshakes a current browser makes.
 // One with normal settings, and one offering only the hybrid ML-KEM groups, to see whether the
 // server can do quantum-safe key exchange. Then the certificate's key and signature.

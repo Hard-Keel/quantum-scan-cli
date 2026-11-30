@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: FSL-1.1-ALv2
+// Copyright 2026 Hard Keel (https://hardkeel.com)
 import { createCipheriv, createECDH, createHash, createHmac, createSign, generateKeyPairSync, publicEncrypt, randomBytes } from "node:crypto";
 import jwt from "jsonwebtoken";
 

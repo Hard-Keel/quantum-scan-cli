@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: FSL-1.1-ALv2
+// Copyright 2026 Hard Keel (https://hardkeel.com)
 // The labeled corpus in bench/ and the misses and false positives it turned up.
 import { test } from "node:test";
 import assert from "node:assert/strict";

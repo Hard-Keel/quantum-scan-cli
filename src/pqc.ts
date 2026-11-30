@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: FSL-1.1-ALv2
+// Copyright 2026 Hard Keel (https://hardkeel.com)
 // Detects post-quantum encryption already in use (ML-KEM, ML-DSA, SLH-DSA, FN-DSA, hybrids).
 // Used only by the readiness score, to credit migration work. Never reported as a problem.
 

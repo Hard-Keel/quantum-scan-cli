@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-License-Identifier: FSL-1.1-ALv2
+// Copyright 2026 Hard Keel (https://hardkeel.com)
 // Hard Keel Quantum Scan, command line.
 // Finds encryption quantum computers will break, weak encryption, exposed infrastructure settings
 // and leaked keys in a folder,

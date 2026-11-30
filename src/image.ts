@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: FSL-1.1-ALv2
+// Copyright 2026 Hard Keel (https://hardkeel.com)
 // Container images, read offline from a file or a folder. Nothing is pulled from a registry and
 // nothing in the image is run. What it reads:
 //

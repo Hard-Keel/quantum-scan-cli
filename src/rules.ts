@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: FSL-1.1-ALv2
+// Copyright 2026 Hard Keel (https://hardkeel.com)
 // Detection rules for quantum-vulnerable and already-weak cryptography.
 // Each rule is a line-level regex scoped to a set of file languages.
 
@@ -158,7 +160,7 @@ export const CRYPTO_RULES: CryptoRule[] = [
   { id: "jose-key-encryption", langs: ["js", "python", "java", "go"], pattern: /['"`](RSA-OAEP(?:-256|-384|-512)?|RSA1_5|ECDH-ES(?:\+A(?:128|192|256)KW)?)['"`]/, algorithm: (m) => (m[1].startsWith("ECDH") ? "ECDH" : "RSA encryption") },
   // A TLS group list in code replaces the library default, which in current Node.js includes hybrid ML-KEM.
   { id: "js-tls-ecdh-curve", langs: ["js"], pattern: /\becdhCurve\s*:\s*['"`]([^'"`]+)['"`]/, algorithm: (m) => (groupsLackMlkem(m[1]) ? "TLS key exchange" : null) },
-  { id: "js-forge-rsa", langs: ["js"], pattern: /\bpki\.rsa\.generateKeyPair\s*\(/, algorithm: "RSA", keySize: /generateKeyPair\s*\(\s*(?:\{\s*bits\s*:\s*)?(\d{3,5})/ },
+  { id: "js-forge-rsa", langs: ["js"], pattern: /\bpki\.rsa\.(?:generateKeyPair|createKeyPairAsync)\s*\(/, algorithm: "RSA", keySize: /generateKeyPair\s*\(\s*(?:\{\s*bits\s*:\s*)?(\d{3,5})/ },
   { id: "js-node-rsa", langs: ["js"], pattern: /\bnew\s+NodeRSA\s*\(/, algorithm: "RSA", keySize: /\bb\s*:\s*(\d{3,5})/ },
   { id: "js-weak-hash", langs: ["js"], pattern: /\bcreateHash\s*\(\s*['"`](md5|sha1)['"`]|\bcreateHmac\s*\(\s*['"`](md5|sha1)['"`]|\bsubtle\.digest\s*\(\s*['"`](SHA-1)['"`]/i, algorithm: (m) => hashOrCipher(m[1] ?? m[2] ?? m[3]) },
   { id: "js-weak-cipher", langs: ["js"], pattern: /\bcreateCipheriv\s*\(\s*['"`]((?:des[a-z0-9-]*)|(?:rc4[a-z0-9-]*)|(?:aes-\d+-ecb))['"`]/i, algorithm: (m) => hashOrCipher(m[1]) },

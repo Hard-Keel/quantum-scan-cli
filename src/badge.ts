@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: FSL-1.1-ALv2
+// Copyright 2026 Hard Keel (https://hardkeel.com)
 // README badge for the quantum readiness score, in the familiar flat badge style.
 // Self-contained SVG: no fonts, scripts or outside requests.
 

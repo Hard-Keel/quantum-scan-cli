@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: FSL-1.1-ALv2
+// Copyright 2026 Hard Keel (https://hardkeel.com)
 // The encryption map report: text for the terminal, one self-contained HTML page, and JSON.
 // Written to the customer's own disk. Nothing here is sent anywhere.
 

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: FSL-1.1-ALv2
+// Copyright 2026 Hard Keel (https://hardkeel.com)
 // Shared types for the Hard Keel quantum-readiness scanner.
 
 import type { InventoryItem } from "./inventory.ts";

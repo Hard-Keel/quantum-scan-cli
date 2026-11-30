@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: FSL-1.1-ALv2
+// Copyright 2026 Hard Keel (https://hardkeel.com)
 // This machine: reads local encryption settings only. No network connections, no changes,
 // and private keys are never opened (only .pub files and certificates).
 

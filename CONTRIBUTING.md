@@ -17,6 +17,15 @@ Open an issue with the "False positive" template. Include the line (with any rea
 
 Contributions are accepted under the Apache 2.0 license. Add a sign-off line to each commit (`git commit -s`) to confirm you wrote it, or have the right to submit it, under the [Developer Certificate of Origin](https://developercertificate.org/).
 
+## Source file headers
+
+Every source file starts with these two lines, after a `#!` line if it has one. Add them to any new file:
+
+```
+// SPDX-License-Identifier: FSL-1.1-ALv2
+// Copyright 2026 Hard Keel (https://hardkeel.com)
+```
+
 ## Security problems
 
 Never open a public issue for a security problem in the scanner. Email security@hardkeel.com instead.
