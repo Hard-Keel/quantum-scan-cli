@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- **Java key factories and signature names.** `KeyFactory.getInstance("RSA" | "EC" | "Ed25519" | ...)` is reported as a key of that type (`SecretKeyFactory` stays out). A signature or key name handed back or stored for later, like `return "SHA256withECDSA"` or `"Ed25519"`, is reported with the hash it fixes.
+- **Private keys pasted with escaped Windows line breaks.** A key in one string with `\r\n` or `\r` between its lines is found, like one with `\n`.
+- **Fuller CBOM.** Parameters an algorithm's name already fixes are written out: the curve for Ed25519, Ed448, X25519 and X448, the digest size for MD5 and SHA-1, the key size for DES and 3DES, the parameter set for ML-KEM, ML-DSA and SLH-DSA, and the curve for JOSE `ES256`, `ES384`, `ES512` and `ES256K`. Nothing is guessed: RSA, ECDSA and AES without a size in the code stay without one.
+- Accuracy on 14 public repositories: 206 of 217 findings right (94.9%), up from 192 of 203.
+
 ## 0.7.0
 
 - **Nothing is sent from CI pipelines unless you turn it on.** When `CI` or `GITHUB_ACTIONS` is set, the scan makes no outbound call. Set `QUANTUM_SCAN_SHARING=on` to share from a pipeline. Runs on a workstation are unchanged.
