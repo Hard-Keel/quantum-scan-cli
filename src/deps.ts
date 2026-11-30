@@ -7,7 +7,7 @@ export type LibraryRisk = "quantum-vulnerable" | "quantum-safe" | "mixed" | "che
 export interface Library {
   name: string;
   version?: string;
-  ecosystem: "npm" | "pypi" | "golang" | "maven" | "cargo" | "gem" | "composer" | "nuget" | "deb" | "apk";
+  ecosystem: "npm" | "pypi" | "golang" | "maven" | "cargo" | "gem" | "composer" | "nuget" | "deb" | "apk" | "generic";
   /** For system packages: the distribution (debian, ubuntu, alpine). */
   namespace?: string;
   file: string;
@@ -29,7 +29,7 @@ const C = (provides: string): Known => ({ provides, risk: "check" });
 
 // Names are matched lower case. "mixed" means it offers both quantum-breakable methods and ones that hold up
 // (AES, hashes, or post-quantum); which one is used is in the code. "check" means it depends on how it is set up.
-const KNOWN: Record<Exclude<Library["ecosystem"], "deb" | "apk">, Record<string, Known>> = {
+const KNOWN: Record<Exclude<Library["ecosystem"], "deb" | "apk" | "generic">, Record<string, Known>> = {
   npm: {
     "node-forge": V("RSA, ECDSA, X.509"),
     "node-rsa": V("RSA"),

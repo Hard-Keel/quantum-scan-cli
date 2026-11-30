@@ -81,15 +81,26 @@ It reads Python, JavaScript and TypeScript, Go, Java, plus Rust, C#, PHP, Ruby, 
 ## Container images
 
 ```sh
+npx @hardkeel/quantum-scan image ghcr.io/shop/api:1.4
+```
+
+Pulls the image straight from its registry, read-only, using the `docker login` or `podman login` already on your machine (credential helpers included). No Docker daemon is needed and nothing in the image is run. Every manifest and layer is checked against its digest, and what each layer gave is cached by that digest, so a second image on the same base only reads its own layers (`--no-cache` turns that off). Multi-platform images default to `linux/amd64`; pick another with `--platform linux/arm64`.
+
+A saved image works too, offline: `docker save` or `podman save` archives, OCI layouts, and unpacked root filesystems, with gzip or zstd layers (zstd needs Node 22.15 or later).
+
+```sh
 docker save shop/api:1.4 -o api.tar
 npx @hardkeel/quantum-scan image api.tar
 ```
 
-Scans a saved image offline: `docker save` or `podman save` archives, OCI layouts, and unpacked root filesystems, with gzip or zstd layers (zstd needs Node 22.15 or later). Nothing is pulled or run. It applies the layers in order (deleted files stay deleted) and reports:
+It applies the layers in order (deleted files stay deleted) and reports:
 
 - **System encryption packages** from the Debian, Ubuntu or Alpine package list: OpenSSL, OpenSSH, Java, Go, GnuTLS, NSS and others, with whether that version can do post-quantum key exchange.
+- **Encryption built into programs** that no package list shows: OpenSSL compiled in statically or shipped as the app's own `libssl.so`, BoringSSL, AWS-LC, LibreSSL, Mbed TLS, wolfSSL, Libgcrypt, libsodium, liboqs and Rust's ring, found by the version text each library compiles in. A program that links to the system's OpenSSL isn't counted twice.
 - **Go programs** built into the image, read for the Go version and modules they were built with. Go 1.24 and later use hybrid ML-KEM by default.
+- **Java keystores** (JKS, JCEKS and PKCS #12) left in the image: which entries hold private keys, and the key type and size of the certificates stored with them. No password is ever tried.
 - **Settings** in the image: sshd and OpenSSL config, nginx, Apache and HAProxy, host keys and certificates.
+- **Package signing keys** the distribution ships (Alpine's keys and the OpenPGP keyrings apt and rpm use), counted by type and size, post-quantum ones included.
 - **Your application code and keys or passwords** left in any layer, and secrets set with `ENV` in the image's build history.
 
 It takes the same options as a folder scan, so `--cbom`, `--format sarif` and `--fail-on` work the same way.
