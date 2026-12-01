@@ -107,7 +107,7 @@ It takes the same options as a folder scan, so `--cbom`, `--format sarif` and `-
 
 ## How accurate it is
 
-Measured, and repeatable with one command. On a labeled corpus of 104 findings with many look-alike negatives, it reports 102 of them and nothing wrong. On 14 public repositories at pinned commits, 192 of the 203 findings it reports are right (94.6%), each one labeled by hand. The method, the caveats and every wrong finding are in [docs/ACCURACY.md](docs/ACCURACY.md); run it yourself with `npm run bench` and `npm run bench:real`.
+Measured, and repeatable with one command. On a labeled corpus of 104 findings with many look-alike negatives, it reports 102 of them and nothing wrong. On 14 public repositories at pinned commits, 206 of the 217 findings it reports are right (94.9%), each one labeled by hand. The method, the caveats and every wrong finding are in [docs/ACCURACY.md](docs/ACCURACY.md); run it yourself with `npm run bench` and `npm run bench:real`.
 
 ## Checking a release
 
