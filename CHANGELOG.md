@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.8.0 (not yet released)
+## 0.8.0
 
 - **New license: the PolyForm Shield License 1.0.0.** The source stays public and free to use on your own code and systems, commercially included. Using the scanner, or something built from it, to compete with Hard Keel isn't allowed. 0.7.0 and earlier stay under Apache 2.0.
 - **`quantum-scan image` pulls straight from a registry.** Give it an image name, like `nginx:1.27-alpine` or `ghcr.io/acme/api@sha256:…`, and it reads the image over the registry API with no Docker or Podman daemon. It only reads. It uses the login already on the machine: Podman's auth file, then Docker's `config.json` and its credential helpers. Credentials go only to an https registry, or to one on this machine. `--platform` picks one platform of a multi-platform image. Every manifest and layer is checked against its digest.
