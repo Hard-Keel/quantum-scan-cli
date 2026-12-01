@@ -8,3 +8,9 @@ use however you want. The license covers the scanner's code only.
 
 Versions 0.7.0 and earlier were released under the Apache License, Version 2.0,
 and remain under it.
+
+This repository also includes copies of the CycloneDX 1.6 JSON schemas, as published, in scripts/cyclonedx-1.6
+(bom-1.6.schema.json, jsf-0.82.schema.json, spdx.schema.json), used only to check the CBOM files
+that tests write. They are not part of the npm package.
+  From the CycloneDX project (OWASP Foundation). Licensed under the Apache License, Version 2.0.
+  Source: https://github.com/CycloneDX/specification (schema/)
