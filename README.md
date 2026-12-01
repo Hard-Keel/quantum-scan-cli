@@ -4,7 +4,7 @@ A free post-quantum readiness scanner. It finds encryption that quantum computer
 
 It grades readiness from A+ to F and writes an encryption inventory (a CycloneDX cryptography bill of materials, or CBOM), SARIF for code scanning, and a plan for moving to post-quantum (PQC) methods on NIST's timeline. Use it from the command line or as a GitHub Action.
 
-Free to use and source available under the [Functional Source License](#license). No account and no dependencies. Your code and results stay on your machine; see [Anonymized sharing](#anonymized-sharing) for the one small summary it sends, and how to turn it off.
+Free to use and source available under the [PolyForm Shield License](#license). No account and no dependencies. Your code and results stay on your machine; see [Anonymized sharing](#anonymized-sharing) for the one small summary it sends, and how to turn it off.
 
 ## Run it
 
@@ -382,7 +382,7 @@ Built by [Hard Keel](https://hardkeel.com). Questions: contact@hardkeel.com. Sec
 
 ## License
 
-Source available under the Functional Source License, Version 1.1, ALv2 Future License ([FSL-1.1-ALv2](LICENSE)). You can read, build and audit every line, and use the scanner on your own code and systems, at work too. The one thing it rules out is offering it, or something built from it, as a competing product or service. Each version becomes Apache 2.0 two years after its release.
+Source available under the PolyForm Shield License 1.0.0 ([PolyForm-Shield-1.0.0](LICENSE)). You can read, build and audit every line, and use the scanner on your own code and systems, at work too. The one thing it rules out is using it, or something built from it, to compete with Hard Keel: offering a product that competes with the scanner or with anything Hard Keel offers using it.
 
 Versions 0.7.0 and earlier were released under the Apache License 2.0 and stay under it.
 
