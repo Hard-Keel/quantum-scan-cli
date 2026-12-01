@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: FSL-1.1-ALv2
+// SPDX-License-Identifier: PolyForm-Shield-1.0.0
 // Copyright 2026 Hard Keel (https://hardkeel.com)
 // Compare a scan with an earlier one, so a team can stop new quantum-vulnerable or weak encryption
 // from creeping in while they work through what is already there. The earlier run is a CBOM this

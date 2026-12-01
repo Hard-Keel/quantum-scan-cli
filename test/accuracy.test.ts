@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: FSL-1.1-ALv2
+// SPDX-License-Identifier: PolyForm-Shield-1.0.0
 // Copyright 2026 Hard Keel (https://hardkeel.com)
 // The labeled corpus in bench/ and the misses and false positives it turned up.
 import { test } from "node:test";

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: FSL-1.1-ALv2
+// SPDX-License-Identifier: PolyForm-Shield-1.0.0
 // Copyright 2026 Hard Keel (https://hardkeel.com)
 // CycloneDX 1.6 Cryptographic Bill of Materials (CBOM) from crypto findings.
 

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: FSL-1.1-ALv2
+// SPDX-License-Identifier: PolyForm-Shield-1.0.0
 // Copyright 2026 Hard Keel (https://hardkeel.com)
 // SonarQube and SonarCloud: findings in Sonar's generic external issue format (SonarQube Server 10.3
 // and later, SonarQube Cloud), read with sonar.externalIssuesReportPaths. Each kind of problem is a

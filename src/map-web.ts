@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: FSL-1.1-ALv2
+// SPDX-License-Identifier: PolyForm-Shield-1.0.0
 // Copyright 2026 Hard Keel (https://hardkeel.com)
 // Websites and public services: proof of ownership, then look-only checks.
 // Every check is a normal connection: the TLS handshake a browser makes, or the settings an SSH

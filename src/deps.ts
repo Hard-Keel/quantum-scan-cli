@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: FSL-1.1-ALv2
+// SPDX-License-Identifier: PolyForm-Shield-1.0.0
 // Copyright 2026 Hard Keel (https://hardkeel.com)
 // Encryption libraries a project depends on, read from its package manifests. A dependency is not
 // proof the code uses it the risky way, so these are listed in the inventory and the CBOM only.

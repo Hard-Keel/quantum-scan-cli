@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: FSL-1.1-ALv2
+// SPDX-License-Identifier: PolyForm-Shield-1.0.0
 // Copyright 2026 Hard Keel (https://hardkeel.com)
 // The full encryption inventory: every algorithm the code uses, not only the ones to fix.
 // Findings cover what quantum computers will break or what is weak now. This records the rest

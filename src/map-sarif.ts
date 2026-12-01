@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: FSL-1.1-ALv2
+// SPDX-License-Identifier: PolyForm-Shield-1.0.0
 // Copyright 2026 Hard Keel (https://hardkeel.com)
 // SARIF 2.1.0 for the security map, so the map's findings can go into security tools that read SARIF.
 // Code findings point at their file and line. Websites, network, equipment and this machine have no

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: FSL-1.1-ALv2
+// SPDX-License-Identifier: PolyForm-Shield-1.0.0
 // Copyright 2026 Hard Keel (https://hardkeel.com)
 // Google Cloud KMS: the algorithm of each key. Load balancers and Cloud SQL are in cloud-gcp-services.ts.
 // Read-only: list calls through the Google Cloud CLI (gcloud), with the sign-in it already has.

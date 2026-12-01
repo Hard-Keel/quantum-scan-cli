@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: FSL-1.1-ALv2
+// SPDX-License-Identifier: PolyForm-Shield-1.0.0
 // Copyright 2026 Hard Keel (https://hardkeel.com)
 // Reads certificates, certificate requests, public keys and DH parameters committed as PEM, so the
 // inventory shows what a key really is (RSA-2048, P-256, ML-DSA-65) instead of guessing from a label.

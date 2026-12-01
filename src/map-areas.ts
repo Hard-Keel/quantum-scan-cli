@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: FSL-1.1-ALv2
+// SPDX-License-Identifier: PolyForm-Shield-1.0.0
 // Copyright 2026 Hard Keel (https://hardkeel.com)
 // The permission card for each area: what it touches, what it reads, what it never does.
 // Shown before an area runs. The answer is no unless the person says yes.

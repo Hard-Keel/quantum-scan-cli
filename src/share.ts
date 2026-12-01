@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: FSL-1.1-ALv2
+// SPDX-License-Identifier: PolyForm-Shield-1.0.0
 // Copyright 2026 Hard Keel (https://hardkeel.com)
 // Builds and sends the anonymized summary of a run. Counts are rounded into bands and every name is
 // checked against a fixed list, so nothing taken from the scanned code or systems can reach us.

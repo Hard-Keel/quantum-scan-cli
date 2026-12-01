@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: FSL-1.1-ALv2
+// SPDX-License-Identifier: PolyForm-Shield-1.0.0
 // Copyright 2026 Hard Keel (https://hardkeel.com)
 // Text that names an algorithm without using it: sentences in strings, translation catalogs, and the
 // rows of a detection table (a scanner's own list of what to look for, or a list of findings).

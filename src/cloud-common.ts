@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: FSL-1.1-ALv2
+// SPDX-License-Identifier: PolyForm-Shield-1.0.0
 // Copyright 2026 Hard Keel (https://hardkeel.com)
 // Shared parts of the live cloud checks: the read-only command runner, scope parsing and wording.
 // Calls run through the provider's own command-line tool (aws, az, gcloud) and its existing sign-in.

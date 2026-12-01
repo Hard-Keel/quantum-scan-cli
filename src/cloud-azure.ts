@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: FSL-1.1-ALv2
+// SPDX-License-Identifier: PolyForm-Shield-1.0.0
 // Copyright 2026 Hard Keel (https://hardkeel.com)
 // Azure Key Vault: the type and size of each key and certificate. Storage, apps and caches are in
 // cloud-azure-services.ts. Read-only: list and show calls through the Azure CLI, with the sign-in it already has.

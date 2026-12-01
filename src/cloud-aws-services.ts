@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: FSL-1.1-ALv2
+// SPDX-License-Identifier: PolyForm-Shield-1.0.0
 // Copyright 2026 Hard Keel (https://hardkeel.com)
 // AWS beyond keys and load balancers: API Gateway, OpenSearch, ElastiCache, RDS, Redshift, EFS, MSK,
 // EC2 key pairs and default disk encryption, Private CA, uploaded IAM certificates, Transfer Family

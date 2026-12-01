@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: FSL-1.1-ALv2
+// SPDX-License-Identifier: PolyForm-Shield-1.0.0
 // Copyright 2026 Hard Keel (https://hardkeel.com)
 // Compare two encryption inventories (CycloneDX 1.6 CBOMs): what was added, what went away, and what
 // changed, like a key size, a parameter set, a risk or the places it is used. Works on CBOMs from this

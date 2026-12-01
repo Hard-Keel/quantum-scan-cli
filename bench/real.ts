@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: FSL-1.1-ALv2
+// SPDX-License-Identifier: PolyForm-Shield-1.0.0
 // Copyright 2026 Hard Keel (https://hardkeel.com)
 // Precision on real code: scans public repositories at pinned commits and compares every finding
 // with the hand labels in bench/real/labels.json. Needs git and network access.

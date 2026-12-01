@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: FSL-1.1-ALv2
+// SPDX-License-Identifier: PolyForm-Shield-1.0.0
 // Copyright 2026 Hard Keel (https://hardkeel.com)
 // Azure beyond Key Vault: storage accounts, App Service and Functions apps, and Azure Cache for Redis.
 // Every call lists or shows settings. Checks that Azure itself now enforces (TLS 1.2 on Storage and SQL)

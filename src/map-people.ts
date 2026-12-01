@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: FSL-1.1-ALv2
+// SPDX-License-Identifier: PolyForm-Shield-1.0.0
 // Copyright 2026 Hard Keel (https://hardkeel.com)
 // People and process: a short, optional checklist about the parts of security no scan can see,
 // such as phishing, admin habits, separation, backups and what happens on a bad day.

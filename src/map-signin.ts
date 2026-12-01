@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: FSL-1.1-ALv2
+// SPDX-License-Identifier: PolyForm-Shield-1.0.0
 // Copyright 2026 Hard Keel (https://hardkeel.com)
 // Sign-in setup on a proved website: the signing algorithm of OAuth, OpenID Connect and SAML.
 // Sign-in tokens and assertions are signed with RSA or elliptic curves almost everywhere, and a
