@@ -411,7 +411,8 @@ function weakHashForSecurity(raw: string, lines: { no: number; text: string }[],
 const KEY_BODY = /^[A-Za-z0-9+/=]{40,}$/;
 function hasKeyMaterial(line: string, next?: { no: number; text: string }): boolean {
   const after = line.split(/PRIVATE KEY(?: BLOCK)?-----/)[1] ?? "";
-  if (after.split(/\\n|\s+/).some((part) => KEY_BODY.test(part))) return true;
+  // Escaped line breaks inside a string: "\n", "\r\n" or "\r" (Windows-style keys pasted into code).
+  if (after.split(/(?:\\r)?\\n|\\r|\s+/).some((part) => KEY_BODY.test(part))) return true;
   return next !== undefined && KEY_BODY.test(next.text.trim().replace(/^["']|["',]$/g, ""));
 }
 

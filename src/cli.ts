@@ -29,6 +29,7 @@ import { cbomDiffText, diffCbom, newRisk, readCbom } from "./cbom-diff.ts";
 import { ctDomain, hostsText, lookupCt, type CtFetch } from "./map-ct.ts";
 import { checkSshQuick, checkTlsQuick, tlsTargets, tlsText } from "./tls-check.ts";
 import { imageScanInput, imageText, loadImage, type ImageScanInput } from "./image.ts";
+import { loadFromRegistry, looksLikeImageRef } from "./registry.ts";
 import { purlOf } from "./deps.ts";
 import { baselineText, compareBaseline, readBaseline, type BaselineDiff } from "./baseline.ts";
 import type { HandshakeFn, SshFn } from "./map-web.ts";
@@ -64,10 +65,14 @@ Usage:
                                     hybrid key exchange, and what key signs the certificate.
                                     ssh://host checks SSH key exchange the same way
                                     (--format json|cyclonedx, --cbom <file>, --require-pq)
-  quantum-scan image <image>        Scan a container image saved to a file or folder (docker
-                                    save, podman save, an OCI layout, or an unpacked root
-                                    filesystem), offline. Takes the same options as a folder
-                                    scan
+  quantum-scan image <image>        Scan a container image: pulled read-only from its registry
+                                    (nginx:1.27, ghcr.io/org/app@sha256:...) with the docker or
+                                    podman login already on this machine, or saved to a file or
+                                    folder (docker save, podman save, an OCI layout, or an
+                                    unpacked root filesystem). Reads packages, settings, keys,
+                                    programs with encryption built in and Java keystores. Takes
+                                    the same options as a folder scan, plus --platform os/arch
+                                    and --no-cache (layers are cached by digest)
   quantum-scan diff <before> <after> Compare two encryption inventories (CycloneDX CBOMs):
                                     what was added, removed or changed (--format json,
                                     --fail-on added,removed,changed,new-risk)
@@ -131,7 +136,7 @@ names, IP addresses or company name. Details: https://hardkeel.com/privacy/
 `;
 
 function parseArgs(argv: string[]) {
-  const flags = new Set(["quiet", "help", "version", "offline", "all", "json"]);
+  const flags = new Set(["quiet", "help", "version", "offline", "all", "json", "no-cache"]);
   const opts: Record<string, string | true> = {};
   const rest: string[] = [];
   for (let i = 0; i < argv.length; i++) {
@@ -641,7 +646,9 @@ export async function run(argv: string[], deps: { send?: Sender; interactive?: b
     }
     let input: ImageScanInput;
     try {
-      input = imageScanInput(await loadImage(dir), dir);
+      const cache = { scanner: VERSION, enabled: opts["no-cache"] !== true };
+      const img = looksLikeImageRef(dir) ? await loadFromRegistry(dir, { platform: typeof opts.platform === "string" ? opts.platform : undefined, cache }) : await loadImage(dir, cache);
+      input = imageScanInput(img, dir);
     } catch (e) {
       console.error(e instanceof Error ? e.message : String(e));
       return 2;
