@@ -384,6 +384,8 @@ Built by [Hard Keel](https://hardkeel.com). Questions: contact@hardkeel.com. Sec
 
 Source available under the PolyForm Shield License 1.0.0 ([PolyForm-Shield-1.0.0](LICENSE)). You can read, build and audit every line, and use the scanner on your own code and systems, at work too. The one thing it rules out is using it, or something built from it, to compete with Hard Keel: offering a product that competes with the scanner or with anything Hard Keel offers using it.
 
+What the scanner makes for you (reports, CBOMs, SARIF files, badges and plans) is yours to use however you want. The license covers the scanner's code only.
+
 Versions 0.7.0 and earlier were released under the Apache License 2.0 and stay under it.
 
 Copyright 2026 Hard Keel ([hardkeel.com](https://hardkeel.com)).

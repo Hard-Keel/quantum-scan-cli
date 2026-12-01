@@ -3,5 +3,8 @@ Copyright 2026 Hard Keel (https://hardkeel.com)
 
 Licensed under the PolyForm Shield License 1.0.0. See LICENSE.
 
+Reports, CBOMs, SARIF files and other output the scanner makes are yours to
+use however you want. The license covers the scanner's code only.
+
 Versions 0.7.0 and earlier were released under the Apache License, Version 2.0,
 and remain under it.
