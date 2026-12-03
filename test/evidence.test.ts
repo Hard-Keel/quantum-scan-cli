@@ -320,20 +320,12 @@ test("quantum-scan evidence: writes the pack, the CSV, the JSON and a manifest o
 });
 
 test("quantum-scan tls: options work after the host names", async () => {
-  const { value, out } = await quietly(async () => {
-    const chunks: string[] = [];
-    const write = process.stdout.write.bind(process.stdout);
-    process.stdout.write = ((s: string) => (chunks.push(String(s)), true)) as typeof process.stdout.write;
-    try {
-      const code = await run(["tls", "example.com", "--format", "json"], { handshake: (async () => ({ ok: true, protocol: "TLSv1.3", cipher: "TLS_AES_128_GCM_SHA256", keyExchange: "X25519" })) as never });
-      return { code, chunks };
-    } finally {
-      process.stdout.write = write;
-    }
-  });
-  void out;
-  assert.equal(value.code, 0);
-  const body = JSON.parse(value.chunks.join(""));
+  const file = join(mkdtempSync(join(tmpdir(), "qs-tls-")), "tls.json");
+  const { value } = await quietly(() =>
+    run(["tls", "example.com", "--format", "json", "--output", file], { handshake: (async () => ({ ok: true, protocol: "TLSv1.3", cipher: "TLS_AES_128_GCM_SHA256", keyExchange: "X25519" })) as never }),
+  );
+  assert.equal(value, 0);
+  const body = JSON.parse(readFileSync(file, "utf8"));
   assert.equal(body.results.length, 1);
   assert.match(JSON.stringify(body.results[0]), /example\.com/);
 });
